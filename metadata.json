@@ -1,0 +1,6 @@
+{
+  "name": "Groundwork — AI Information Assistant",
+  "description": "A grounded AI information assistant that answers questions strictly from a verified knowledge sheet, explains when details are unavailable, and logs live Q&A test examples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
